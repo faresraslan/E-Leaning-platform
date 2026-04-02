@@ -1,0 +1,69 @@
+{
+  "nav": {
+    "home": "Home",
+    "myCourses": "My Courses",
+    "dashboard": "Dashboard",
+    "login": "Login",
+    "signUp": "Sign Up",
+    "logout": "Logout"
+  },
+  "home": {
+    "hero_title": "Start Your Learning Journey Today",
+    "hero_subtitle": "Discover thousands of courses from expert instructors worldwide",
+    "search_placeholder": "Search for courses...",
+    "search": "Search",
+    "categories": "Browse Categories",
+    "featured": "Featured Courses",
+    "latest": "Latest Courses",
+    "courses": "courses"
+  },
+  "course": {
+    "enroll": "Enroll",
+    "enrollFree": "Enroll for Free",
+    "buyNow": "Buy Now",
+    "continue": "Continue Learning",
+    "instructor": "Instructor",
+    "curriculum": "Course Curriculum",
+    "lessons": "lessons",
+    "hours": "hours",
+    "students": "students",
+    "free": "Free"
+  },
+  "auth": {
+    "welcomeBack": "Welcome back",
+    "signInSubtitle": "Sign in to continue your learning journey",
+    "username": "Username",
+    "password": "Password",
+    "signIn": "Sign In",
+    "orContinueWith": "or continue with",
+    "googleSignIn": "Sign in with Google",
+    "noAccount": "Don't have an account?",
+    "signUp": "Sign up",
+    "createAccount": "Create your account",
+    "signUpSubtitle": "Start your learning journey today",
+    "firstName": "First Name",
+    "lastName": "Last Name",
+    "email": "Email",
+    "confirmPassword": "Confirm Password",
+    "iWantTo": "I want to",
+    "learn": "Learn",
+    "asStudent": "As a student",
+    "teach": "Teach",
+    "asInstructor": "As an instructor",
+    "hasAccount": "Already have an account?",
+    "signInLink": "Sign in"
+  },
+  "quiz": {
+    "startQuiz": "Start Quiz",
+    "question": "Question",
+    "of": "of",
+    "previous": "Previous",
+    "next": "Next",
+    "submit": "Submit Quiz",
+    "congratulations": "Congratulations!",
+    "keepLearning": "Keep Learning!",
+    "scored": "You scored",
+    "correct": "correct",
+    "backHome": "Back to Home"
+  }
+}
